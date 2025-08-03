@@ -1,6 +1,6 @@
 Ao realizar o git clone e iniciar o vscode receberá uma notificação solicitando que instale as extensões recomendas, é só clicar em `install`. Caso ela não apareça abra as extensões do vscode e cole o comando `@recommended` na barra de busca, ele filtrará as extensões recomendadas que você não possui.
 
-Antes de iniciar o código, rodar o commando `npm install` no terminal para instalar as dependências. De preferência utilize _ubuntu _ou _gitbash_, porém em teoria funciona tranquilamente com o _powershell_, **não use o CMD as ferramentas não dão suporte para ele**.
+Antes de iniciar o código, rodar o commando `npm install` no terminal para instalar as dependências. De preferência utilize _ubuntu _ ou _gitbash_, porém em teoria funciona tranquilamente com o _powershell_, **não use o CMD as ferramentas não dão suporte para ele**.
 
 ## Arquivos diferentes do repositório:
 **1. ESLint:**
